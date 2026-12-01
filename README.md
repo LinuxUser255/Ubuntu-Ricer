@@ -5,9 +5,8 @@ One script that turns a stock Ubuntu (GNOME) VM into a ready-to-use workstation:
 ## Quick start
 
 ```bash
-sudo apt-get install -y git
-git clone https://github.com/LinuxUser255/Ubuntu-Ricer.git
-cd Ubuntu-Ricer
+curl -LO https://raw.githubusercontent.com/LinuxUser255/Ubuntu-Ricer/refs/heads/main/ubuntu-ricer.sh
+chmod +x ubuntu-ricer.sh
 ./ubuntu-ricer.sh
 ```
 
